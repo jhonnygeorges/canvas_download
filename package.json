@@ -1,0 +1,19 @@
+{
+  "name": "wharton-canvas-downloader",
+  "version": "1.0.0",
+  "description": "Download all Wharton MBA Canvas course materials",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.0",
+    "axios": "^1.7.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.2.0",
+    "mime-types": "^2.1.35",
+    "p-limit": "^3.1.0",
+    "playwright": "^1.45.0",
+    "sanitize-filename": "^1.6.3"
+  }
+}

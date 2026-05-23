@@ -1,0 +1,10 @@
+{
+  "outputDir": "wharton_materials",
+  "zipOutput": "wharton_materials.zip",
+  "canvasBaseUrl": "https://canvas.upenn.edu",
+  "delay": 1500,
+  "maxRetries": 3,
+  "concurrentDownloads": 2,
+  "headless": false,
+  "failedLogFile": "failed_downloads.log"
+}
